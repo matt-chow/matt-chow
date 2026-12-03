@@ -1,3 +1,36 @@
-<img src="assets/poster-hero.svg" width="100%" alt="Matthew Chow. Honours Economics, University of Waterloo. Data science: statistics, machine learning, visualization and scientific computing. Illustrated with a mathematically generated figure that changes daily."><a href="https://github.com/matt-chow/nsah2026"><img src="assets/poster-parallax.svg" width="33.333%" alt="Parallax: NASA SPHEREx infrared sky, epoch to epoch. NASA Space Apps Challenge 2026, built with coding agents."></a><a href="https://github.com/awosoga/rvolleydata"><img src="assets/poster-rvolleydata.svg" width="33.333%" alt="rvolleydata: professional volleyball data in R and Python. Co-author."></a><a href="https://github.com/uwaggs/usportsR"><img src="assets/poster-usportsr.svg" width="33.334%" alt="usportsR: Canadian university sport data in R. Contributor."></a><a href="https://github.com/matt-chow/boredgames"><img src="assets/poster-boredgames.svg" width="66.666%" alt="BoredGames: real-time browser board games. Creative experiment, built with coding agents."></a><a href="https://doi.org/10.1093/jrssig/qmae038"><img src="assets/poster-paper.svg" width="33.334%" alt="Peaks and primes: Do athletes get one shot at glory? Significance 21(3), 2024. Co-author."></a>
+<img src="assets/poster-hero.svg" width="100%" alt="Matthew Chow. Honours Economics, University of Waterloo. Data science: statistics, machine learning, visualization and scientific computing. Illustrated with a mathematically generated figure that changes daily.">
 
-<sub><a href="https://www.linkedin.com/in/mchowcl/">LinkedIn</a> · <a href="mailto:mchowcl@gmail.com">Email</a> · <a href="https://matt-chow.github.io/resume/">CV</a></sub>
+I'm Matthew, a BA Economics student at the University of Waterloo interested in applied AI, data science and analytics. On the side, I build small creative software projects, often with coding agents.
+
+### Current
+
+<img src="https://uwaterloo.ca/profiles/uw_base_profile/themes/uw_fdsu_theme_resp/apple-touch-icon.png" height="20" align="absmiddle" alt=""> **[University of Waterloo](https://uwaterloo.ca)** · BA Economics<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/250px-Flag_of_Canada_%28Pantone%29.svg.png" height="14" align="absmiddle" alt=""> **[Housing, Infrastructure and Communities Canada](https://housing-infrastructure.canada.ca/)** · Applied AI & Data Science · since Sep 2026<br>
+<img src="https://avatars.githubusercontent.com/u/170460371?v=4" height="20" align="absmiddle" alt=""> **[UWAGGS](https://uwaggs.com)** · President · since Apr 2026<br>
+<img src="https://lens-x.vercel.app/logo.png" height="20" align="absmiddle" alt=""> **[LensX](https://lens-x.vercel.app)** · GTM Engineer · since May 2026<br>
+<img src="https://www.mercor.com/favicon.png" height="20" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · since May 2026
+
+### Previous
+
+<img src="https://www.ontario.ca/themes/ontario_2021/assets/favicon/apple-touch-icon.png" height="20" align="absmiddle" alt=""> **[Ontario Ministry of Energy and Mines](https://www.ontario.ca/page/ministry-energy-and-mines)** · Data Scientist · May–Aug 2026<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Toronto_Parking_Authority_Logo.png" height="20" align="absmiddle" alt=""> **[Toronto Parking Authority](https://www.greenp.com)** · Data Analyst · Jan–Apr 2026<br>
+**Commissioned** · Growth · Jan–Apr 2026<br>
+**University of Waterloo** · Research Assistant · 2024–2025
+
+### Data Science & Research
+
+- **[Peaks and primes](https://doi.org/10.1093/jrssig/qmae038)**: an article in *Significance* (2024), co-written with David Awosoga, on when athletes reach their peak.
+- **[usports-data](https://github.com/uwaggs/usports-data)**: public data releases for U SPORTS, Canadian university sport, which I maintain with UWAGGS.
+- **[usportsR](https://uwaggs.github.io/usportsR/)**, **[rvolleydata](https://awosoga.github.io/rvolleydata/)** and **[ceblR](https://awosoga.github.io/ceblR/)**: R packages for U SPORTS, professional volleyball and Canadian Elite Basketball League data, which I helped build.
+
+### Creative Experiments
+
+- **[Parallax](https://github.com/matt-chow/nsah2026)**: a NASA Space Apps 2026 entry for comparing SPHEREx infrared images of the same sky taken months apart. Built with coding agents.
+- **[BoredGames](https://github.com/matt-chow/boredgames)**: real-time multiplayer card and board games in the browser. Built with coding agents.
+- **[Collector's Archive](https://github.com/matt-chow/Matt_Portfolio)**: my portfolio as a trading-card set, with packs to open and a binder to fill.
+
+### Languages & Tools
+
+Python (pandas, PySpark) · R · SQL · SPSS · Databricks · Snowflake · Microsoft Fabric · Git
+
+[LinkedIn](https://www.linkedin.com/in/mchowcl/) · [Email](mailto:mchowcl@gmail.com) · [CV](https://matt-chow.github.io/resume/)
