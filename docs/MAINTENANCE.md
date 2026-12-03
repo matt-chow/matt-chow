@@ -21,7 +21,7 @@ The same figure and seed always produce a byte-identical SVG.
 
 ## Affiliation logos
 
-Logos are hot-linked from official sources (GitHub proxies them), never stored here. Each has a transparent background and stays visible on GitHub's light and dark themes. Keep `height="28" align="absmiddle" alt=""`: the linked name next to each logo carries the meaning. The Canada flag uses `height="20"` to keep its 2:1 ratio at a similar optical size. Waterloo's crest appears on both Waterloo rows.
+Logos are hot-linked from official sources (GitHub proxies them), never stored here. Each has a transparent background and stays visible on GitHub's light and dark themes. Keep `height="28" align="absmiddle" alt=""`: the linked name next to each logo carries the meaning. The Canada flag uses `height="20"` to keep its 2:1 ratio at a similar optical size. Waterloo's crest appears under Education and on the Research Assistant row under Experience.
 
 | Organisation | Logo source |
 |---|---|
@@ -41,6 +41,7 @@ If a site moves its icon, the image breaks: swap the URL or drop the `<img>` and
 - Peaks and primes: Crossref lists David Awosoga and Matthew Chow as authors (doi:10.1093/jrssig/qmae038).
 - usports-data, usportsR, rvolleydata, ceblR: matt-chow appears in each repository's contributors and on the CV as an R package developer.
 - Parallax (`nsah2026`), BoredGames, Collector's Archive (`Matt_Portfolio`): owned repositories. "Built with coding agents" marks repos whose history includes agent co-authored commits.
+- Hackathons: Devpost lists mchowcl as a team member on PrintDnD, unif.ai and Njidion (*Spy X Company*). Placings come from Matthew and his portfolio (`Matt_Portfolio/src/content/manifest.ts`). Devpost's own badges differ: PrintDnD shows "Winner, Bracket Bot: Best Use of Bracket Bot Hardware" with no place, unif.ai shows "1st Place Paper - Best Designed Hack", and Njidion shows no badge. His roles on PrintDnD and unif.ai are from the portfolio.
 - Confluence is left out: its repository is private.
 - Package download counts are not shown. CRAN logs (RStudio mirror, to 2 Dec 2026) give rvolleydata 3,488, usportsR 2,821 and ceblR 3,704, but these count all users of shared packages.
 
