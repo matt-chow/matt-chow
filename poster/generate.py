@@ -21,7 +21,6 @@ OUT = os.path.join(HERE, "..", "assets")
 # Palette: cream paper, two inks, two spot colours.
 PAPER, INK, VERMILION, TEAL, MUSTARD = "#F2EBDA", "#25332F", "#B4472F", "#3F6358", "#D6B262"
 W = 840
-COLS = [40, 40 + (W - 128) / 3 + 24, 40 + 2 * ((W - 128) / 3 + 24)]  # 3-column grid, 24 gutter
 
 FIGURES = ["lorenz", "walks", "mixture"]
 
@@ -312,7 +311,7 @@ def hero(figure, seed):
               f"visualization and scientific computing. Illustrated with {names[figure]}, generated in Python.")
     p.css.append(TRACER_CSS)
     caption = draw_figure(p, figure, seed)
-    x = COLS[0]
+    x = 40  # left margin
     p.text(x, 66, "Matthew Chow", "SansBold", 19)
     p.text(x, 87, "Honours Economics, University of Waterloo", "Sans", 13, TEAL)
     p.text(x - 4, 318, "Data", "Display", 128, INK, track=-3)
@@ -324,128 +323,6 @@ def hero(figure, seed):
     p.save("poster-hero.svg")
 
 
-# ---------------------------------------------------------------- exhibits
-
-def exhibit(file, offset, name, desc, meta, alt, art, w=280, h=262):
-    """offset: panel's x on the poster; text aligns to the shared column grid."""
-    p = Panel(w, h, name, alt)
-    col = min(c for c in COLS if c >= offset) - offset
-    art(p, col)
-    p.text(col, 210, name, "SansBold", 22)
-    p.text(col, 232, desc, "Sans", 14.5)
-    p.text(col, 251, meta, "Mono", 10.5, TEAL)
-    p.save(file)
-    return p
-
-
-def art_parallax(p, x):
-    """Two epochs of the same star field; one high-proper-motion star moves between them."""
-    rng = random.Random(4)
-    x0, y0, s = x, 26, 150
-    p.add(f'<rect x="{x0}" y="{y0}" width="{s}" height="{s}" fill="{INK}"/>')
-    for _ in range(46):
-        sx, sy, m = rng.uniform(6, s - 6), rng.uniform(6, s - 6), rng.paretovariate(2.2)
-        p.add(f'<circle cx="{x0 + sx:.1f}" cy="{y0 + sy:.1f}" r="{min(2.6, .55 * m):.2f}" fill="{PAPER}"/>')
-    ax, ay, bx, by = x0 + 52, y0 + 98, x0 + 92, y0 + 62
-    p.add(f'<circle cx="{ax}" cy="{ay}" r="2.4" fill="{PAPER}" opacity=".35"/><circle cx="{bx}" cy="{by}" r="2.4" fill="{MUSTARD}"/>')
-    p.add(f'<path d="M{ax} {ay}L{bx - 4} {by + 4}" stroke="{MUSTARD}" stroke-width=".8" stroke-dasharray="2 2"/>')
-    p.add(f'<circle cx="{bx}" cy="{by}" r="9" fill="none" stroke="{VERMILION}" stroke-width="1.4"/>')
-
-
-def art_volley(p, x):
-    """Side view of serve arcs over a net: projectile paths y = v·sinθ·t − g t²/2."""
-    rng = random.Random(9)
-    base, net = 176, x + 78
-    p.add(f'<path d="M{x} {base}H{x + 232}" stroke="{INK}" stroke-width="1.2"/>')
-    p.add(f'<path d="M{net} {base}V{base - 52}" stroke="{INK}" stroke-width="1.6"/>')
-    p.add(f'<path d="M{net} {base - 52}v14" stroke="{INK}" stroke-width="4"/>')
-    lands = []
-    for i in range(14):
-        v, th = rng.uniform(15.5, 17.5), math.radians(rng.uniform(10, 18))
-        g, h0, pts, t = 9.81, 3.0, [], 0.0
-        while True:
-            X, Y = v * math.cos(th) * t, h0 + v * math.sin(th) * t - g * t * t / 2
-            pts.append((x + 6 + X * 9.2, base - Y * 17))
-            if Y <= 0:
-                break
-            t += 0.03
-        lands.append(pts[-1][0])
-        p.add(f'<path d="{path_d(pts)}" fill="none" stroke="{TEAL if i else VERMILION}" stroke-width="{1.4 if i == 0 else .6}" opacity="{1 if i == 0 else .75}"/>')
-    for lx in lands:
-        p.add(f'<path d="M{lx:.1f} {base + 4}v7" stroke="{INK}" stroke-width=".8"/>')
-    p.add(f'<circle cx="{x + 6}" cy="{base - 51}" r="3" fill="{MUSTARD}"/>')
-
-
-def art_bump(p, x):
-    """Bump chart: league standings over eight seasons, one team's path in vermilion."""
-    rng = random.Random(6)
-    n, seasons, y0, dy, dx = 6, 8, 30, 25, 31
-    order, history = list(range(n)), []
-    for _ in range(seasons):
-        history.append(order[:])
-        for i in range(n - 1):  # adjacent swaps: standings drift rather than reshuffle
-            if rng.random() < 0.4:
-                order[i], order[i + 1] = order[i + 1], order[i]
-    for team in sorted(range(n), key=lambda t: t == 2):  # highlighted team drawn last
-        pts = [(x + 4 + k * dx, y0 + h.index(team) * dy) for k, h in enumerate(history)]
-        on = team == 2
-        p.add(f'<path d="{path_d(pts)}" fill="none" stroke="{VERMILION if on else TEAL}" stroke-width="{2 if on else .9}" stroke-linejoin="round"/>')
-        p.add("".join(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{3 if on else 2.2}" fill="{VERMILION if on else PAPER}" stroke="{VERMILION if on else INK}" stroke-width=".8"/>' for px, py in pts))
-    p.add(f'<path d="M{x} {y0 + n * dy - 6}H{x + 4 + (seasons - 1) * dx + 4}" stroke="{INK}" stroke-width=".8"/>')
-
-
-def art_tree(p, x, y=22, w=210, h=110):
-    """A small game tree: alternating max/min levels, the principal variation in vermilion."""
-    levels = [[(x + w / 2, y + 6)]]
-    for d in range(1, 4):
-        n, row = 3 ** d if d < 3 else 18, []
-        for i in range(n):
-            row.append((x + w * (i + .5) / n, y + 6 + d * h / 3.2))
-        levels.append(row)
-    pv = [0, 1, 4, 13]
-    for d in range(1, 4):
-        parent_n = len(levels[d - 1])
-        for i, (cx, cy) in enumerate(levels[d]):
-            px, py = levels[d - 1][min(parent_n - 1, i * parent_n // len(levels[d]))]
-            on = pv[d] == i and pv[d - 1] == min(parent_n - 1, i * parent_n // len(levels[d]))
-            p.add(f'<path d="M{px:.1f} {py:.1f}L{cx:.1f} {cy:.1f}" stroke="{VERMILION if on else INK}" stroke-width="{1.4 if on else .5}"/>')
-    for d, row in enumerate(levels):
-        for i, (cx, cy) in enumerate(row):
-            fill = VERMILION if pv[d] == i else (INK if d % 2 == 0 else PAPER)
-            if d == 3 and pv[d] == i:
-                p.text(cx, cy + 14, "+3", "Mono", 10, VERMILION, "middle")
-            p.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{3.2 if d < 3 else 2}" fill="{fill}" stroke="{INK}" stroke-width=".8"/>')
-
-
-def art_peak(p, x, base, w, amp):
-    """Performance vs age: a skewed rise-and-decline curve (gamma-shaped), peak marked."""
-    f = lambda a: (a / 6) ** 2 * math.exp(-(a - 12) / 6) / 4 if a > 0 else 0  # mode at a = 12
-    pts = [(x + i * w / 60, base - amp * f(i * 0.6) / f(12)) for i in range(61)]
-    p.add(f'<path d="M{x} {base}h{w}" stroke="{INK}" stroke-width=".8"/>')
-    p.add(f'<path d="{path_d(pts)}" fill="none" stroke="{INK}" stroke-width="1.3"/>')
-    pk = min(pts, key=lambda t: t[1])
-    p.add(f'<path d="M{pk[0]:.1f} {pk[1]:.1f}V{base}" stroke="{VERMILION}" stroke-width="1" stroke-dasharray="2 2"/><circle cx="{pk[0]:.1f}" cy="{pk[1]:.1f}" r="3" fill="{VERMILION}"/>')
-
-
-def footer_panels():
-    h = 156
-    p = Panel(560, h, "BoredGames", "BoredGames, a creative experiment built with coding agents: real-time multiplayer board games in the browser. Illustrated with a game tree.")
-    art_tree(p, COLS[0], 18, 220, 104)
-    x = COLS[1]
-    p.text(x, 62, "BoredGames", "SansBold", 22)
-    p.text(x, 84, "Real-time browser board games", "Sans", 14.5)
-    p.text(x, 103, "Creative experiment · with coding agents", "Mono", 10.5, TEAL)
-    p.save("poster-boredgames.svg")
-
-    q = Panel(280, h, "Peaks and primes", "Peaks and primes: Do athletes get one shot at glory? Awosoga and Chow, Significance 21(3), 2024. Illustrated with an age-performance curve.")
-    x = COLS[2] - 560
-    art_peak(q, 224, 103, 44, 52)
-    q.text(x, 62, "Peaks and primes", "SansBold", 22)
-    q.text(x, 84, "Athlete age and performance", "Sans", 14.5)
-    q.text(x, 103, "Significance, 2024 · co-author", "Mono", 10.5, TEAL)
-    q.save("poster-paper.svg")
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--figure", choices=FIGURES)
@@ -455,13 +332,6 @@ def main():
     figure = a.figure or FIGURES[today.toordinal() % len(FIGURES)]
     seed = a.seed if a.seed is not None else int(today.strftime("%Y%m%d"))
     hero(figure, seed)
-    exhibit("poster-parallax.svg", 0, "Parallax", "SPHEREx sky, epoch to epoch", "Hackathon · with coding agents",
-            "Parallax: blink between NASA SPHEREx archive images of the same sky. Illustrated with a star field and one moving star.", art_parallax)
-    exhibit("poster-rvolleydata.svg", 280, "rvolleydata", "Professional volleyball data in R", "R · Python · co-author",
-            "rvolleydata and pyvolleydata: professional volleyball data packages. Illustrated with serve trajectories over a net.", art_volley)
-    exhibit("poster-usportsr.svg", 560, "usportsR", "Canadian university sport data in R", "R · contributor",
-            "usportsR: an R package for U SPORTS, Canadian university sport, data. Illustrated with a bump chart of standings.", art_bump)
-    footer_panels()
     print(figure, seed)
 
 
