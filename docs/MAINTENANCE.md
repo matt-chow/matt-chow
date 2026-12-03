@@ -21,17 +21,18 @@ The same figure and seed always produce a byte-identical SVG.
 
 ## Affiliation logos
 
-Logos are hot-linked from official sources (GitHub proxies them), never stored here. Keep `height="20" align="absmiddle" alt=""`: the linked name next to each logo carries the meaning. The Canada flag uses `height="14"` to keep its 2:1 ratio at a similar optical size. Waterloo's logo appears once, under Current.
+Logos are hot-linked from official sources (GitHub proxies them), never stored here. Each has a transparent background and stays visible on GitHub's light and dark themes. Keep `height="28" align="absmiddle" alt=""`: the linked name next to each logo carries the meaning. The Canada flag uses `height="20"` to keep its 2:1 ratio at a similar optical size. Waterloo's crest appears on both Waterloo rows.
 
 | Organisation | Logo source |
 |---|---|
-| University of Waterloo | uwaterloo.ca apple-touch-icon |
+| University of Waterloo | uwaterloo.ca theme `icon.svg` |
 | Housing, Infrastructure and Communities Canada | Flag of Canada, Wikimedia Commons |
-| UWAGGS | GitHub organisation avatar (`uwaggs`) |
+| UWAGGS | uwaggs.ca `Main_gold.png` (the black mark disappears in dark mode) |
 | LensX | lens-x.vercel.app/logo.png |
 | Mercor | mercor.com/favicon.png |
-| Ontario Ministry of Energy and Mines | ontario.ca apple-touch-icon |
+| Ontario Ministry of Energy and Mines | ontario.ca `ontario-logo--mobile.svg` |
 | Toronto Parking Authority | Wikimedia Commons |
+| Commissioned | commissioned.tech/icon.svg (switches colour with the theme itself) |
 
 If a site moves its icon, the image breaks: swap the URL or drop the `<img>` and keep the text link.
 
