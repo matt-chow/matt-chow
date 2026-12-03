@@ -4,18 +4,18 @@ I'm Matthew, a BA Economics student at the University of Waterloo interested in 
 
 ### Current
 
-<img src="https://uwaterloo.ca/profiles/uw_base_profile/themes/uw_fdsu_theme_resp/apple-touch-icon.png" height="20" align="absmiddle" alt=""> **[University of Waterloo](https://uwaterloo.ca)** · BA Economics<br>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/250px-Flag_of_Canada_%28Pantone%29.svg.png" height="14" align="absmiddle" alt=""> **[Housing, Infrastructure and Communities Canada](https://housing-infrastructure.canada.ca/)** · Applied AI & Data Science · since Sep 2026<br>
-<img src="https://avatars.githubusercontent.com/u/170460371?v=4" height="20" align="absmiddle" alt=""> **[UWAGGS](https://uwaggs.com)** · President · since Apr 2026<br>
-<img src="https://lens-x.vercel.app/logo.png" height="20" align="absmiddle" alt=""> **[LensX](https://lens-x.vercel.app)** · GTM Engineer · since May 2026<br>
-<img src="https://www.mercor.com/favicon.png" height="20" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · since May 2026
+<img src="https://uwaterloo.ca/profiles/uw_base_profile/themes/uw_fdsu_theme_resp/icon.svg" height="28" align="absmiddle" alt=""> **[University of Waterloo](https://uwaterloo.ca)** · BA Economics<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/250px-Flag_of_Canada_%28Pantone%29.svg.png" height="20" align="absmiddle" alt=""> **[Housing, Infrastructure and Communities Canada](https://housing-infrastructure.canada.ca/)** · Applied AI & Data Science · since Sep 2026<br>
+<img src="https://www.uwaggs.ca/Main_gold.png" height="28" align="absmiddle" alt=""> **[UWAGGS](https://uwaggs.com)** · President · since Apr 2026<br>
+<img src="https://lens-x.vercel.app/logo.png" height="28" align="absmiddle" alt=""> **[LensX](https://lens-x.vercel.app)** · GTM Engineer · since May 2026<br>
+<img src="https://www.mercor.com/favicon.png" height="28" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · since May 2026
 
 ### Previous
 
-<img src="https://www.ontario.ca/themes/ontario_2021/assets/favicon/apple-touch-icon.png" height="20" align="absmiddle" alt=""> **[Ontario Ministry of Energy and Mines](https://www.ontario.ca/page/ministry-energy-and-mines)** · Data Scientist · May–Aug 2026<br>
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Toronto_Parking_Authority_Logo.png" height="20" align="absmiddle" alt=""> **[Toronto Parking Authority](https://www.greenp.com)** · Data Analyst · Jan–Apr 2026<br>
-**Commissioned** · Growth · Jan–Apr 2026<br>
-**University of Waterloo** · Research Assistant · 2024–2025
+<img src="https://www.ontario.ca/themes/ontario_2021/assets/ontario-logo--mobile.svg" height="28" align="absmiddle" alt=""> **[Ontario Ministry of Energy and Mines](https://www.ontario.ca/page/ministry-energy-and-mines)** · Data Scientist · May–Aug 2026<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Toronto_Parking_Authority_Logo.png" height="28" align="absmiddle" alt=""> **[Toronto Parking Authority](https://www.greenp.com)** · Data Analyst · Jan–Apr 2026<br>
+<img src="https://commissioned.tech/icon.svg" height="28" align="absmiddle" alt=""> **[Commissioned](https://commissioned.tech)** · Growth · Jan–Apr 2026<br>
+<img src="https://uwaterloo.ca/profiles/uw_base_profile/themes/uw_fdsu_theme_resp/icon.svg" height="28" align="absmiddle" alt=""> **[University of Waterloo](https://uwaterloo.ca)** · Research Assistant · 2024–2025
 
 ### Data Science & Research
 
