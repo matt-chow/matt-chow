@@ -32,7 +32,7 @@ I'm Matthew, a BA Economics student at the University of Waterloo interested in 
 
 - 🥈 **[PrintDnD](https://devpost.com/software/printdnd)** · 2nd place, BracketBot track, Hack the North 2026. A robot that resets 3D printers between jobs; I led the teleoperation data collection used to fine-tune its vision-language-action model.
 - 🥈 **[unif.ai](https://devpost.com/software/unif-ai)** · 2nd place, Paper design track, LA Hacks AI Hackathon 2026. Personal AI agents that talk to each other and group people for events; I designed the sprites in Paper and co-built the live agent visualizer.
-- 🥉 **[Njidion](https://devpost.com/software/njidion)** · 3rd place overall, Stupid Ideas Hackathon 2026. *Spy X Company*, a browser game about finding the spy in a trillion-dollar GPU company.
+- 🥉 **[Spy X Company](https://devpost.com/software/njidion)** · 3rd place overall, Stupid Ideas Hackathon 2026. A browser game about finding the spy in a trillion-dollar GPU company.
 - **[Parallax](https://github.com/matt-chow/nsah2026)** · NASA Space Apps 2026. Compares SPHEREx infrared images of the same sky taken months apart. Built with coding agents.
 
 ### Creative Experiments
