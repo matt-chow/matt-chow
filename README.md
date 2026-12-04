@@ -8,10 +8,15 @@ I'm Matthew, a BA Economics student at the University of Waterloo interested in 
 
 ### Experience
 
+#### Current
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/250px-Flag_of_Canada_%28Pantone%29.svg.png" height="20" align="absmiddle" alt=""> **[Housing, Infrastructure and Communities Canada](https://housing-infrastructure.canada.ca/)** · Applied AI & Data Science · since Sep 2026<br>
 <img src="https://www.uwaggs.ca/Main_gold.png" height="28" align="absmiddle" alt=""> **[UWAGGS](https://uwaggs.com)** · President · since Apr 2026<br>
 <img src="https://lens-x.vercel.app/logo.png" height="28" align="absmiddle" alt=""> **[LensX](https://lens-x.vercel.app)** · GTM Engineer · since May 2026<br>
-<img src="https://www.mercor.com/favicon.png" height="28" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · since May 2026<br>
+<img src="https://www.mercor.com/favicon.png" height="28" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · since May 2026
+
+#### Past
+
 <img src="https://www.ontario.ca/themes/ontario_2021/assets/ontario-logo--mobile.svg" height="28" align="absmiddle" alt=""> **[Ontario Ministry of Energy and Mines](https://www.ontario.ca/page/ministry-energy-and-mines)** · Data Scientist · May–Aug 2026<br>
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Toronto_Parking_Authority_Logo.png" height="28" align="absmiddle" alt=""> **[Toronto Parking Authority](https://www.greenp.com)** · Data Analyst · Jan–Apr 2026<br>
 <img src="https://commissioned.tech/icon.svg" height="28" align="absmiddle" alt=""> **[Commissioned](https://commissioned.tech)** · Growth · Jan–Apr 2026<br>
