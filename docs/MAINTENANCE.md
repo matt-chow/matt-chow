@@ -36,6 +36,10 @@ Logos are hot-linked from official sources (GitHub proxies them), never stored h
 
 If a site moves its icon, the image breaks: swap the URL or drop the `<img>` and keep the text link.
 
+## Tool badges
+
+Languages & Tools uses shields.io badges (`style=flat-square`, brand colour, Simple Icons logo with `logoColor=white`), all on one line so they wrap as a row. A line holding only an `<img>` tag counts as its own HTML block in Markdown, so one badge per line stacks them vertically. SQL, SPSS and Microsoft Fabric have no Simple Icons logo, so they show text only.
+
 ## Content sources (checked December 2026)
 
 - Peaks and primes: Crossref lists David Awosoga and Matthew Chow as authors (doi:10.1093/jrssig/qmae038).
