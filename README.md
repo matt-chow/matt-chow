@@ -37,6 +37,6 @@ I'm Matthew, a BA Economics student at the University of Waterloo interested in 
 
 ### Languages & Tools
 
-Python (pandas, PySpark) · R · SQL · SPSS · Databricks · Snowflake · Microsoft Fabric · Git
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/SPSS-0F62FE?style=flat-square" alt="SPSS"> <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake"> <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square" alt="Microsoft Fabric"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 
 [LinkedIn](https://www.linkedin.com/in/mchowcl/) · [Email](mailto:mchowcl@gmail.com) · [CV](https://matt-chow.github.io/resume/)
