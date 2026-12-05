@@ -1,6 +1,6 @@
 <img src="assets/poster-hero.svg" width="100%" alt="Matthew Chow. Honours Economics, University of Waterloo. Data science: statistics, machine learning, visualization and scientific computing. Illustrated with a mathematically generated figure that changes daily.">
 
-I'm Matthew, a BA Economics student at the University of Waterloo interested in applied AI, data science and analytics. On the side, I build small creative software projects, often with coding agents.
+I'm Matthew, a student at the University of Waterloo working in applied AI, data science and analytics. On the side, I build small creative software projects, often with coding agents.
 
 ### Education
 
