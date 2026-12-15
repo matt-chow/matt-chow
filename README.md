@@ -16,7 +16,7 @@ I'm Matthew, a student at the University of Waterloo working in applied AI, data
 
 #### Past
 
-<img src="https://www.mercor.com/favicon.png" height="28" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · since May 2026
+<img src="https://www.mercor.com/favicon.png" height="28" align="absmiddle" alt=""> **[Mercor](https://www.mercor.com)** · Data Annotator · May-Dec 2026 <br>
 <img src="https://www.ontario.ca/themes/ontario_2021/assets/ontario-logo--mobile.svg" height="28" align="absmiddle" alt=""> **[Ontario Ministry of Energy and Mines](https://www.ontario.ca/page/ministry-energy-and-mines)** · Data Scientist · May–Aug 2026<br>
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Toronto_Parking_Authority_Logo.png" height="28" align="absmiddle" alt=""> **[Toronto Parking Authority](https://www.greenp.com)** · Data Analyst · Jan–Apr 2026<br>
 <img src="https://commissioned.tech/icon.svg" height="28" align="absmiddle" alt=""> **[Commissioned](https://commissioned.tech)** · Growth · Jan–Apr 2026<br>
