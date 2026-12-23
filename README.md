@@ -25,7 +25,7 @@ I'm Matthew, a student at the University of Waterloo working in applied AI, data
 ### Data Science & Research
 
 - **[Peaks and primes](https://doi.org/10.1093/jrssig/qmae038)**: an article in *Significance* (2024), co-written with David Awosoga, on when athletes reach their peak.
-- **[usports-data](https://github.com/uwaggs/usports-data)**: public data releases for U SPORTS, Canadian university sport, which I maintain with UWAGGS.
+- **[usports-data](https://github.com/uwaggs/usports-data)**: public data releases for U SPORTS, Canadian university sports.
 - **[usportsR](https://uwaggs.github.io/usportsR/)**, **[rvolleydata](https://awosoga.github.io/rvolleydata/)** and **[ceblR](https://awosoga.github.io/ceblR/)**: R packages for U SPORTS, professional volleyball and Canadian Elite Basketball League data, which I helped build.
 
 ### Hackathons
